@@ -9,9 +9,8 @@
 
 ##  About Me
 - Fullstack Developer
-- Working on LunaLunarian and LunarianJS
-- Blog, Coming Soon
-
+- Co-Owner @ Dashers Network & Developer @ Lunacy
+- Certificates Coming Soon
 ##  Stuff I Know
 
 <div align="left">
