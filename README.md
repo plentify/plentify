@@ -1,6 +1,7 @@
 <div align="center">
 
-![Uploading bundle_c_banner.gif…]()
+
+<img width="540" height="304" alt="bundle_c_banner" src="https://github.com/user-attachments/assets/e1b5a0dd-69af-4f1d-b7ac-d63abcccd93a" />
 
 
 
